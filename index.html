@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lEE293</title>
+<meta name="description" content="lEE293의 개인 페이지">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #16181d;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8b949e;
+      --line: #21262d;
+      --accent: #58a6ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic",
+                 "Apple SD Gothic Neo", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+  }
+  main {
+    width: 100%;
+    max-width: 34rem;
+  }
+  .mark {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    background: var(--fg);
+    color: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.75rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.6rem;
+  }
+  p {
+    margin: 0 0 1rem;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 2rem 0 1.25rem;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  footer {
+    font-size: 0.875rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">L</div>
+    <h1>lEE293</h1>
+    <p>나중에 쓸 수 있게 만들어 둔 기본 GitHub Pages입니다.</p>
+    <p>아직 준비 중이에요. 곧 여기에 무언가가 올라옵니다.</p>
+    <hr>
+    <footer>
+      <a href="https://github.com/lEE293">GitHub</a>
+      <span>© 2026 lEE293</span>
+    </footer>
+  </main>
+</body>
+</html>
